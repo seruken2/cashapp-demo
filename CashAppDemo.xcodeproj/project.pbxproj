@@ -1,0 +1,366 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		17F1D6864E0E21A13C6BC903 /* CashAppRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 368BE3AB77AEEE1193E4CE66 /* CashAppRootView.swift */; };
+		427519E4B590B0038BA013C7 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3E73D5C25BDBB75D178CB6E /* HomeView.swift */; };
+		68DED9FC85DBF83E1DB7FDD2 /* DemoState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 812C50E6E8509EBD22258AA3 /* DemoState.swift */; };
+		70D98A7B2459129C8C055625 /* SuccessView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90FB9F10C310E04D0771915A /* SuccessView.swift */; };
+		7DA1134D5FEAD788C7FA59E6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7A4C7BD413FE52309BF8118A /* Assets.xcassets */; };
+		943A1E5AA00FA00EEF23BB60 /* PayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81D7E059B0886710854A5752 /* PayView.swift */; };
+		A531D9847831B24AE6E75D14 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 794CD96F49A3267A91F11B68 /* Preview Assets.xcassets */; };
+		DD416E47EE5234C5BCED522C /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 80B700FC1341B8DF6EA0F58F /* Foundation.framework */; };
+		F0D4FFC75F28F80BE025E07E /* CashAppDemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6361E7168EC363AA75109DA5 /* CashAppDemoApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2B9EBBD466C6CE0A83C980EC /* CashAppDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CashAppDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		368BE3AB77AEEE1193E4CE66 /* CashAppRootView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CashAppRootView.swift; sourceTree = "<group>"; };
+		5B857EA53FF0DFC5B0B0F995 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		6361E7168EC363AA75109DA5 /* CashAppDemoApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CashAppDemoApp.swift; sourceTree = "<group>"; };
+		794CD96F49A3267A91F11B68 /* Preview Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		7A4C7BD413FE52309BF8118A /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		80B700FC1341B8DF6EA0F58F /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		812C50E6E8509EBD22258AA3 /* DemoState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DemoState.swift; sourceTree = "<group>"; };
+		81D7E059B0886710854A5752 /* PayView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PayView.swift; sourceTree = "<group>"; };
+		90FB9F10C310E04D0771915A /* SuccessView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SuccessView.swift; sourceTree = "<group>"; };
+		A3E73D5C25BDBB75D178CB6E /* HomeView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		90C3D8AD5FD8F308F5EA3AD1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DD416E47EE5234C5BCED522C /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1C951951E07CF9DE99A367D3 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E774DAC76E888BC268DA99CE /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		608C46ED13F4FCEA93C21D24 /* CashAppDemo */ = {
+			isa = PBXGroup;
+			children = (
+				DBDAC3DAC8E5E265373F06AD /* Preview Content */,
+				6361E7168EC363AA75109DA5 /* CashAppDemoApp.swift */,
+				812C50E6E8509EBD22258AA3 /* DemoState.swift */,
+				368BE3AB77AEEE1193E4CE66 /* CashAppRootView.swift */,
+				A3E73D5C25BDBB75D178CB6E /* HomeView.swift */,
+				81D7E059B0886710854A5752 /* PayView.swift */,
+				90FB9F10C310E04D0771915A /* SuccessView.swift */,
+				7A4C7BD413FE52309BF8118A /* Assets.xcassets */,
+				5B857EA53FF0DFC5B0B0F995 /* Info.plist */,
+			);
+			name = CashAppDemo;
+			path = CashAppDemo;
+			sourceTree = "<group>";
+		};
+		DBDAC3DAC8E5E265373F06AD /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				794CD96F49A3267A91F11B68 /* Preview Assets.xcassets */,
+			);
+			name = "Preview Content";
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		E518925ED976538C41694DF9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2B9EBBD466C6CE0A83C980EC /* CashAppDemo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E774DAC76E888BC268DA99CE /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				80B700FC1341B8DF6EA0F58F /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		F00C0E782B76830427CEA02D = {
+			isa = PBXGroup;
+			children = (
+				E518925ED976538C41694DF9 /* Products */,
+				1C951951E07CF9DE99A367D3 /* Frameworks */,
+				608C46ED13F4FCEA93C21D24 /* CashAppDemo */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3403D865503E67A65B424B43 /* CashAppDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5A14F9DB86E21EF184C25BF9 /* Build configuration list for PBXNativeTarget "CashAppDemo" */;
+			buildPhases = (
+				1D21951F184A51C5B30AE4EA /* Sources */,
+				90C3D8AD5FD8F308F5EA3AD1 /* Frameworks */,
+				A084CF82AC134CE71DDDDAD3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CashAppDemo;
+			productName = CashAppDemo;
+			productReference = 2B9EBBD466C6CE0A83C980EC /* CashAppDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		72B71FAC762A01D2B69FA625 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 54BDD8D8A2578D914889DF6A /* Build configuration list for PBXProject "CashAppDemo" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F00C0E782B76830427CEA02D;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E518925ED976538C41694DF9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3403D865503E67A65B424B43 /* CashAppDemo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A084CF82AC134CE71DDDDAD3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7DA1134D5FEAD788C7FA59E6 /* Assets.xcassets in Resources */,
+				A531D9847831B24AE6E75D14 /* Preview Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1D21951F184A51C5B30AE4EA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F0D4FFC75F28F80BE025E07E /* CashAppDemoApp.swift in Sources */,
+				68DED9FC85DBF83E1DB7FDD2 /* DemoState.swift in Sources */,
+				17F1D6864E0E21A13C6BC903 /* CashAppRootView.swift in Sources */,
+				427519E4B590B0038BA013C7 /* HomeView.swift in Sources */,
+				943A1E5AA00FA00EEF23BB60 /* PayView.swift in Sources */,
+				70D98A7B2459129C8C055625 /* SuccessView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2BE851B016E884D723AF133B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = CashAppDemo/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.demo.CashAppDemo;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		2F16CEEEACB63B206C11AFCF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = CashAppDemo/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.demo.CashAppDemo;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		6087BD1178099E8DA1AC687A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		C30DD3837CD6C45D0D677D25 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		54BDD8D8A2578D914889DF6A /* Build configuration list for PBXProject "CashAppDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C30DD3837CD6C45D0D677D25 /* Debug */,
+				6087BD1178099E8DA1AC687A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5A14F9DB86E21EF184C25BF9 /* Build configuration list for PBXNativeTarget "CashAppDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2BE851B016E884D723AF133B /* Release */,
+				2F16CEEEACB63B206C11AFCF /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 72B71FAC762A01D2B69FA625 /* Project object */;
+}
